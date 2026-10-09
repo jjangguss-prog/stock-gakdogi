@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "app": "reports",
+ "name": "증권사 리포트",
+ "url": "https://jjangguss-prog.github.io/stock-gakdogi/reports/",
+ "updated": "2026-12-24T17:38+09:00",
+ "asof": "12/24 리포트 · 17:38 반영",
+ "line": "리포트 75건 · 목표가 올림 0·내림 3 · 분위기 내리는 쪽",
+ "facts": [
+  {
+   "k": "오늘 리포트",
+   "v": "75건",
+   "d": "종목 23 · 산업 12"
+  },
+  {
+   "k": "목표가",
+   "v": "올림 0 · 내림 3",
+   "d": "새로 다룸 3"
+  },
+  {
+   "k": "증권가 분위기",
+   "v": "평소보다 내리는 쪽",
+   "d": "올림 비율 41% (10년 중간 53%)"
+  },
+  {
+   "k": "목표가 적중",
+   "v": "1년 안 43%",
+   "d": "리포트 32,609건 실측"
+  }
+ ],
+ "brief": [
+  "증권가는 미중 휴전 연장에 반도체 반등을 봤지만 물가와 금리 인상 우려는 남았다고 본다.",
+  "목표가 올림 0건, 내림 3건. 반도체·바이오·기타 1건씩이고 하나마이크론은 6개월 만에 -42.1%.",
+  "12/28까지 사야 배당을 받고 29일이 배당락일이라는 시각. 다음 주엔 FOMC 의사록을 본다."
+ ],
+ "links": [
+  {
+   "label": "오늘 3줄",
+   "url": "https://jjangguss-prog.github.io/stock-gakdogi/reports/#today"
+  },
+  {
+   "label": "목표가 바꾼 종목",
+   "url": "https://jjangguss-prog.github.io/stock-gakdogi/reports/#moves"
+  },
+  {
+   "label": "얼마나 믿을까",
+   "url": "https://jjangguss-prog.github.io/stock-gakdogi/reports/#trust"
+  }
+ ],
+ "street": "증권가는 미중 휴전 연장에 반도체 반등을 봤지만 물가와 금리 인상 우려는 남았다고 본다."
+}
